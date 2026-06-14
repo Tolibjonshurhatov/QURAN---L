@@ -1,0 +1,21 @@
+{
+  "name": "Quran Uzbek App",
+  "short_name": "QURAN",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#f4f7f5",
+  "theme-color": "#1a7a4a",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "quran new.jpg",
+      "type": "image/jpg",
+      "sizes": "192x192"
+    },
+    {
+      "src": "quran new.jpg",
+      "type": "image/jpg",
+      "sizes": "512x512"
+    }
+  ]
+}
